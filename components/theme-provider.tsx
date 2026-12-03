@@ -3,7 +3,7 @@
 import * as React from "react";
 import { ThemeProvider as NextThemesProvider } from "next-themes";
 
-const VALID_THEMES = ["light", "dark", "system"];
+const VALID_THEMES = ["light", "dark"];
 
 // next-themes applies whatever is stored as a class name, so an unknown value
 // (e.g. "Default Theme", left by another app on the same origin) crashes it.
