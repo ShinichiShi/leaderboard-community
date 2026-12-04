@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1791945996904,
+  "updatedAt": 1796390477317,
   "period": "Last_30days",
   "repos": [
     {
@@ -8,8 +8,8 @@
       "language": "JavaScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/CircuitVerseDocs",
-      "stars": 100,
-      "forks": 317,
+      "stars": 99,
+      "forks": 321,
       "current": {
         "pr_opened": 2,
         "pr_merged": 0,
@@ -29,19 +29,19 @@
       "language": "JavaScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/CircuitVerse",
-      "stars": 1275,
-      "forks": 2117,
+      "stars": 1301,
+      "forks": 2190,
       "current": {
-        "pr_opened": 86,
-        "pr_merged": 8,
-        "issue_created": 36,
-        "currentTotalContribution": 130
+        "pr_opened": 52,
+        "pr_merged": 9,
+        "issue_created": 25,
+        "currentTotalContribution": 86
       },
       "previous": {
-        "pr_merged": 6
+        "pr_merged": 3
       },
       "growth": {
-        "pr_merged": 2
+        "pr_merged": 6
       }
     },
     {
@@ -50,19 +50,19 @@
       "language": "JavaScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/Interactive-Book",
-      "stars": 169,
+      "stars": 167,
       "forks": 249,
       "current": {
-        "pr_opened": 1,
+        "pr_opened": 0,
         "pr_merged": 0,
-        "issue_created": 1,
-        "currentTotalContribution": 2
+        "issue_created": 0,
+        "currentTotalContribution": 0
       },
       "previous": {
-        "pr_merged": 1
+        "pr_merged": 0
       },
       "growth": {
-        "pr_merged": -1
+        "pr_merged": 0
       }
     },
     {
@@ -92,19 +92,19 @@
       "language": "Dart",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/mobile-app",
-      "stars": 93,
-      "forks": 147,
+      "stars": 95,
+      "forks": 151,
       "current": {
-        "pr_opened": 4,
+        "pr_opened": 2,
         "pr_merged": 0,
-        "issue_created": 3,
-        "currentTotalContribution": 7
+        "issue_created": 0,
+        "currentTotalContribution": 2
       },
       "previous": {
-        "pr_merged": 4
+        "pr_merged": 1
       },
       "growth": {
-        "pr_merged": -4
+        "pr_merged": -1
       }
     },
     {
@@ -113,19 +113,19 @@
       "language": "SCSS",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/Blog",
-      "stars": 8,
-      "forks": 74,
+      "stars": 7,
+      "forks": 76,
       "current": {
-        "pr_opened": 1,
+        "pr_opened": 0,
         "pr_merged": 0,
         "issue_created": 0,
-        "currentTotalContribution": 1
+        "currentTotalContribution": 0
       },
       "previous": {
-        "pr_merged": 6
+        "pr_merged": 1
       },
       "growth": {
-        "pr_merged": -6
+        "pr_merged": -1
       }
     },
     {
@@ -219,12 +219,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/upptime",
       "stars": 3,
-      "forks": 4,
+      "forks": 5,
       "current": {
         "pr_opened": 0,
         "pr_merged": 0,
-        "issue_created": 0,
-        "currentTotalContribution": 0
+        "issue_created": 1,
+        "currentTotalContribution": 1
       },
       "previous": {
         "pr_merged": 0
@@ -323,19 +323,19 @@
       "language": "JavaScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/cv-frontend-vue",
-      "stars": 67,
-      "forks": 305,
+      "stars": 75,
+      "forks": 352,
       "current": {
-        "pr_opened": 61,
-        "pr_merged": 20,
-        "issue_created": 66,
-        "currentTotalContribution": 147
+        "pr_opened": 65,
+        "pr_merged": 18,
+        "issue_created": 51,
+        "currentTotalContribution": 134
       },
       "previous": {
-        "pr_merged": 18
+        "pr_merged": 14
       },
       "growth": {
-        "pr_merged": 2
+        "pr_merged": 4
       }
     },
     {
@@ -366,7 +366,7 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/simple_discussion",
       "stars": 1,
-      "forks": 19,
+      "forks": 20,
       "current": {
         "pr_opened": 0,
         "pr_merged": 0,
@@ -407,13 +407,13 @@
       "language": "TypeScript",
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/community-dashboard",
-      "stars": 12,
-      "forks": 53,
+      "stars": 10,
+      "forks": 54,
       "current": {
-        "pr_opened": 2,
+        "pr_opened": 0,
         "pr_merged": 0,
-        "issue_created": 3,
-        "currentTotalContribution": 5
+        "issue_created": 0,
+        "currentTotalContribution": 0
       },
       "previous": {
         "pr_merged": 0
