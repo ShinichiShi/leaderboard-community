@@ -94,7 +94,7 @@ const CustomPeakLabel = ({
         fontSize={12}
         fontWeight="bold"
       >
-        High
+        Low
       </text>
       <circle
         cx={0}
