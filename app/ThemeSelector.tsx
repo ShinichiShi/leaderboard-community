@@ -16,7 +16,7 @@ export default function ThemeSelector() {
 
   const handleThemeChange = (newTheme: string) => {
     // Ensure only valid theme values are set
-    const validThemes = ["light", "dark", "system"];
+    const validThemes = ["light", "dark"];
     if (validThemes.includes(newTheme)) {
       setTheme(newTheme);
     }
@@ -37,9 +37,6 @@ export default function ThemeSelector() {
         </DropdownMenuItem>
         <DropdownMenuItem onClick={() => handleThemeChange("dark")}>
           Dark
-        </DropdownMenuItem>
-        <DropdownMenuItem onClick={() => handleThemeChange("system")}>
-          System
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
