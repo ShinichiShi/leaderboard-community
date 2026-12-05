@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796390477317,
+  "updatedAt": 1796453695422,
   "period": "Last_30days",
   "repos": [
     {
@@ -32,10 +32,10 @@
       "stars": 1301,
       "forks": 2190,
       "current": {
-        "pr_opened": 52,
+        "pr_opened": 51,
         "pr_merged": 9,
-        "issue_created": 25,
-        "currentTotalContribution": 86
+        "issue_created": 24,
+        "currentTotalContribution": 84
       },
       "previous": {
         "pr_merged": 3
@@ -326,10 +326,10 @@
       "stars": 75,
       "forks": 352,
       "current": {
-        "pr_opened": 65,
+        "pr_opened": 62,
         "pr_merged": 18,
-        "issue_created": 51,
-        "currentTotalContribution": 134
+        "issue_created": 52,
+        "currentTotalContribution": 132
       },
       "previous": {
         "pr_merged": 14
@@ -408,12 +408,12 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/42944450?v=4",
       "html_url": "https://github.com/CircuitVerse/community-dashboard",
       "stars": 10,
-      "forks": 54,
+      "forks": 55,
       "current": {
-        "pr_opened": 0,
+        "pr_opened": 1,
         "pr_merged": 0,
         "issue_created": 0,
-        "currentTotalContribution": 0
+        "currentTotalContribution": 1
       },
       "previous": {
         "pr_merged": 0
