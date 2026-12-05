@@ -1,11 +1,11 @@
 {
   "organization": "CircuitVerse",
-  "lastUpdated": "2026-12-04T12:13:31.700Z",
+  "lastUpdated": "2026-12-05T05:24:34.960Z",
   "reviewMetrics": {
-    "totalReviews": 160,
-    "reviewsLast7Days": 15,
+    "totalReviews": 155,
+    "reviewsLast7Days": 14,
     "reviewsLast30Days": 29,
-    "averageReviewTimeHours": 282.43,
+    "averageReviewTimeHours": 243.3,
     "topReviewers": [
       {
         "username": "Nihal4777",
@@ -39,16 +39,11 @@
       }
     ],
     "reviewVelocity": {
-      "daily": 2.142857142857143,
-      "weekly": 15,
+      "daily": 2,
+      "weekly": 14,
       "monthly": 29
     },
     "dailyReviewData": [
-      {
-        "date": "2026-11-21",
-        "reviews": 1,
-        "avgTimeHours": 69.75972222222222
-      },
       {
         "date": "2026-11-22",
         "reviews": 0,
@@ -111,17 +106,33 @@
       },
       {
         "date": "2026-12-04",
+        "reviews": 1,
+        "avgTimeHours": 1.1925
+      },
+      {
+        "date": "2026-12-05",
         "reviews": 0,
         "avgTimeHours": 0
       }
     ],
     "reviewStateDistribution": {
-      "approved": 20,
+      "approved": 15,
       "changesRequested": 7,
       "commented": 133,
-      "pending": 544
+      "pending": 545
     },
     "prsNeedingReview": [
+      {
+        "number": 1625,
+        "title": "fix: correct Test Bench tutorial tooltip position",
+        "author": "AryaMourya",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/219014666?v=4",
+        "createdAt": "2026-12-04T15:57:59Z",
+        "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1625",
+        "repository": "cv-frontend-vue",
+        "ageHours": 13.4,
+        "isDraft": false
+      },
       {
         "number": 1621,
         "title": "fix: preserve unsigned ALU logical outputs (#1620)",
@@ -130,7 +141,7 @@
         "createdAt": "2026-12-02T20:23:40Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1621",
         "repository": "cv-frontend-vue",
-        "ageHours": 39.8,
+        "ageHours": 57,
         "isDraft": false
       },
       {
@@ -141,7 +152,7 @@
         "createdAt": "2026-12-02T17:56:50Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1619",
         "repository": "cv-frontend-vue",
-        "ageHours": 42.3,
+        "ageHours": 59.5,
         "isDraft": false
       },
       {
@@ -152,7 +163,7 @@
         "createdAt": "2026-12-02T17:13:48Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1618",
         "repository": "cv-frontend-vue",
-        "ageHours": 43,
+        "ageHours": 60.2,
         "isDraft": false
       },
       {
@@ -163,7 +174,7 @@
         "createdAt": "2026-12-02T14:02:48Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
         "repository": "cv-frontend-vue",
-        "ageHours": 46.2,
+        "ageHours": 63.4,
         "isDraft": false
       },
       {
@@ -174,7 +185,7 @@
         "createdAt": "2026-12-01T16:37:22Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/8404",
         "repository": "CircuitVerse",
-        "ageHours": 67.6,
+        "ageHours": 84.8,
         "isDraft": false
       },
       {
@@ -185,7 +196,7 @@
         "createdAt": "2026-12-01T14:02:49Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
         "repository": "cv-frontend-vue",
-        "ageHours": 70.2,
+        "ageHours": 87.4,
         "isDraft": false
       },
       {
@@ -196,7 +207,7 @@
         "createdAt": "2026-12-01T07:23:27Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
         "repository": "cv-frontend-vue",
-        "ageHours": 76.8,
+        "ageHours": 94,
         "isDraft": false
       },
       {
@@ -207,7 +218,7 @@
         "createdAt": "2026-12-01T07:00:10Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/8402",
         "repository": "CircuitVerse",
-        "ageHours": 77.2,
+        "ageHours": 94.4,
         "isDraft": false
       },
       {
@@ -218,7 +229,7 @@
         "createdAt": "2026-11-30T16:46:45Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/8399",
         "repository": "CircuitVerse",
-        "ageHours": 91.4,
+        "ageHours": 108.6,
         "isDraft": false
       },
       {
@@ -229,7 +240,7 @@
         "createdAt": "2026-11-30T13:17:30Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/8397",
         "repository": "CircuitVerse",
-        "ageHours": 94.9,
+        "ageHours": 112.1,
         "isDraft": false
       },
       {
@@ -240,7 +251,7 @@
         "createdAt": "2026-11-28T17:57:39Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1610",
         "repository": "cv-frontend-vue",
-        "ageHours": 138.3,
+        "ageHours": 155.4,
         "isDraft": false
       },
       {
@@ -251,7 +262,7 @@
         "createdAt": "2026-11-28T15:06:06Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1609",
         "repository": "cv-frontend-vue",
-        "ageHours": 141.1,
+        "ageHours": 158.3,
         "isDraft": false
       },
       {
@@ -262,7 +273,7 @@
         "createdAt": "2026-11-28T05:55:10Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1608",
         "repository": "cv-frontend-vue",
-        "ageHours": 150.3,
+        "ageHours": 167.5,
         "isDraft": false
       },
       {
@@ -273,7 +284,7 @@
         "createdAt": "2026-11-27T18:52:26Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1607",
         "repository": "cv-frontend-vue",
-        "ageHours": 161.4,
+        "ageHours": 178.5,
         "isDraft": false
       },
       {
@@ -284,7 +295,7 @@
         "createdAt": "2026-11-27T17:54:32Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1605",
         "repository": "cv-frontend-vue",
-        "ageHours": 162.3,
+        "ageHours": 179.5,
         "isDraft": false
       },
       {
@@ -295,7 +306,7 @@
         "createdAt": "2026-11-27T14:09:33Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1604",
         "repository": "cv-frontend-vue",
-        "ageHours": 166.1,
+        "ageHours": 183.3,
         "isDraft": false
       },
       {
@@ -306,7 +317,7 @@
         "createdAt": "2026-11-27T12:26:26Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1602",
         "repository": "cv-frontend-vue",
-        "ageHours": 167.8,
+        "ageHours": 185,
         "isDraft": false
       },
       {
@@ -317,7 +328,7 @@
         "createdAt": "2026-11-26T19:24:10Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1600",
         "repository": "cv-frontend-vue",
-        "ageHours": 184.8,
+        "ageHours": 202,
         "isDraft": false
       },
       {
@@ -328,18 +339,7 @@
         "createdAt": "2026-11-26T18:27:54Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1598",
         "repository": "cv-frontend-vue",
-        "ageHours": 185.8,
-        "isDraft": false
-      },
-      {
-        "number": 1597,
-        "title": "fix(v1): resolve guest avatar circle and locale dropdown contrast",
-        "author": "JituRewar",
-        "authorAvatar": "https://avatars.githubusercontent.com/u/229604335?v=4",
-        "createdAt": "2026-11-26T16:55:33Z",
-        "url": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1597",
-        "repository": "cv-frontend-vue",
-        "ageHours": 187.3,
+        "ageHours": 202.9,
         "isDraft": false
       }
     ],
@@ -353,7 +353,7 @@
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/8083",
         "repository": "CircuitVerse",
         "approvals": 2,
-        "ageHours": 1003.9
+        "ageHours": 1021.1
       },
       {
         "number": 7996,
@@ -364,7 +364,7 @@
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/7996",
         "repository": "CircuitVerse",
         "approvals": 1,
-        "ageHours": 1387.1
+        "ageHours": 1404.3
       },
       {
         "number": 7839,
@@ -375,7 +375,7 @@
         "url": "https://github.com/CircuitVerse/CircuitVerse/pull/7839",
         "repository": "CircuitVerse",
         "approvals": 1,
-        "ageHours": 2210.8
+        "ageHours": 2228
       }
     ]
   },
@@ -384,24 +384,18 @@
     "openIssues": 286,
     "closedIssues": 189,
     "pendingTriage": 243,
-    "recentlyTriaged": 26,
+    "recentlyTriaged": 24,
     "triageVelocity": {
-      "daily": 3.7142857142857144,
-      "weekly": 26
+      "daily": 3.4285714285714284,
+      "weekly": 24
     },
     "ageDistribution": {
-      "lessThan24h": 2,
-      "oneToSevenDays": 9,
-      "sevenToThirtyDays": 41,
+      "lessThan24h": 1,
+      "oneToSevenDays": 8,
+      "sevenToThirtyDays": 43,
       "moreThanThirtyDays": 191
     },
     "dailyTriageData": [
-      {
-        "date": "2026-11-21",
-        "triaged": 2,
-        "pending": 0,
-        "total": 2
-      },
       {
         "date": "2026-11-22",
         "triaged": 15,
@@ -476,12 +470,32 @@
       },
       {
         "date": "2026-12-04",
-        "triaged": 1,
+        "triaged": 2,
         "pending": 0,
-        "total": 1
+        "total": 2
+      },
+      {
+        "date": "2026-12-05",
+        "triaged": 0,
+        "pending": 0,
+        "total": 0
       }
     ],
     "issuesPendingTriage": [
+      {
+        "number": 1624,
+        "title": "🐞 Bug: Fix final Test Bench tooltip positioning in simulator tutorial",
+        "author": "AryaMourya",
+        "authorAvatar": "https://avatars.githubusercontent.com/u/219014666?v=4",
+        "createdAt": "2026-12-04T15:11:52Z",
+        "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1624",
+        "repository": "cv-frontend-vue",
+        "ageHours": 14.2,
+        "labels": [
+          "🐞 bug",
+          "pending triage"
+        ]
+      },
       {
         "number": 1623,
         "title": "🐞 Bug: Lite Mode checkbox resets to OFF after closing and reopening Properties Panel on mobile view",
@@ -490,7 +504,7 @@
         "createdAt": "2026-12-03T22:37:11Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1623",
         "repository": "cv-frontend-vue",
-        "ageHours": 13.6,
+        "ageHours": 30.8,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -504,7 +518,7 @@
         "createdAt": "2026-12-03T18:56:50Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1622",
         "repository": "cv-frontend-vue",
-        "ageHours": 17.3,
+        "ageHours": 34.5,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -518,7 +532,7 @@
         "createdAt": "2026-12-02T20:01:02Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
         "repository": "cv-frontend-vue",
-        "ageHours": 40.2,
+        "ageHours": 57.4,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -532,7 +546,7 @@
         "createdAt": "2026-12-02T17:13:03Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1617",
         "repository": "cv-frontend-vue",
-        "ageHours": 43,
+        "ageHours": 60.2,
         "labels": []
       },
       {
@@ -543,7 +557,7 @@
         "createdAt": "2026-12-02T13:51:57Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
         "repository": "cv-frontend-vue",
-        "ageHours": 46.4,
+        "ageHours": 63.5,
         "labels": [
           "🌟 feature"
         ]
@@ -556,7 +570,7 @@
         "createdAt": "2026-12-01T06:50:17Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
         "repository": "cv-frontend-vue",
-        "ageHours": 77.4,
+        "ageHours": 94.6,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -570,7 +584,7 @@
         "createdAt": "2026-11-30T16:26:19Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8398",
         "repository": "CircuitVerse",
-        "ageHours": 91.8,
+        "ageHours": 109,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -584,7 +598,7 @@
         "createdAt": "2026-11-30T07:03:31Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8395",
         "repository": "CircuitVerse",
-        "ageHours": 101.2,
+        "ageHours": 118.4,
         "labels": [
           "pending triage"
         ]
@@ -597,7 +611,7 @@
         "createdAt": "2026-11-27T18:34:07Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1606",
         "repository": "cv-frontend-vue",
-        "ageHours": 161.7,
+        "ageHours": 178.8,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -611,7 +625,7 @@
         "createdAt": "2026-11-27T13:53:37Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1603",
         "repository": "cv-frontend-vue",
-        "ageHours": 166.3,
+        "ageHours": 183.5,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -625,7 +639,7 @@
         "createdAt": "2026-11-27T12:18:02Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1601",
         "repository": "cv-frontend-vue",
-        "ageHours": 167.9,
+        "ageHours": 185.1,
         "labels": [
           "🌟 feature",
           "pending triage"
@@ -639,7 +653,7 @@
         "createdAt": "2026-11-26T19:13:03Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1599",
         "repository": "cv-frontend-vue",
-        "ageHours": 185,
+        "ageHours": 202.2,
         "labels": [
           "🌟 feature",
           "pending triage"
@@ -653,7 +667,7 @@
         "createdAt": "2026-11-26T14:17:51Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1596",
         "repository": "cv-frontend-vue",
-        "ageHours": 189.9,
+        "ageHours": 207.1,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -667,7 +681,7 @@
         "createdAt": "2026-11-26T00:27:26Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8324",
         "repository": "CircuitVerse",
-        "ageHours": 203.8,
+        "ageHours": 221,
         "labels": []
       },
       {
@@ -678,7 +692,7 @@
         "createdAt": "2026-11-25T19:44:51Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8323",
         "repository": "CircuitVerse",
-        "ageHours": 208.5,
+        "ageHours": 225.7,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -692,7 +706,7 @@
         "createdAt": "2026-11-25T10:58:47Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1589",
         "repository": "cv-frontend-vue",
-        "ageHours": 217.2,
+        "ageHours": 234.4,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -706,7 +720,7 @@
         "createdAt": "2026-11-24T06:36:27Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1580",
         "repository": "cv-frontend-vue",
-        "ageHours": 245.6,
+        "ageHours": 262.8,
         "labels": [
           "🐞 bug"
         ]
@@ -719,7 +733,7 @@
         "createdAt": "2026-11-23T13:08:46Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1578",
         "repository": "cv-frontend-vue",
-        "ageHours": 263.1,
+        "ageHours": 280.3,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -733,7 +747,7 @@
         "createdAt": "2026-11-22T16:35:06Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8220",
         "repository": "CircuitVerse",
-        "ageHours": 283.6,
+        "ageHours": 300.8,
         "labels": [
           "🐞 bug"
         ]
@@ -746,7 +760,7 @@
         "createdAt": "2026-11-22T16:34:59Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1577",
         "repository": "cv-frontend-vue",
-        "ageHours": 283.6,
+        "ageHours": 300.8,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -760,7 +774,7 @@
         "createdAt": "2026-11-22T14:29:42Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1576",
         "repository": "cv-frontend-vue",
-        "ageHours": 285.7,
+        "ageHours": 302.9,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -774,7 +788,7 @@
         "createdAt": "2026-11-22T13:14:38Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1575",
         "repository": "cv-frontend-vue",
-        "ageHours": 287,
+        "ageHours": 304.2,
         "labels": []
       },
       {
@@ -785,7 +799,7 @@
         "createdAt": "2026-11-22T08:11:16Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1574",
         "repository": "cv-frontend-vue",
-        "ageHours": 292,
+        "ageHours": 309.2,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -799,7 +813,7 @@
         "createdAt": "2026-11-21T21:47:14Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1571",
         "repository": "cv-frontend-vue",
-        "ageHours": 302.4,
+        "ageHours": 319.6,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -813,7 +827,7 @@
         "createdAt": "2026-11-21T21:11:28Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1570",
         "repository": "cv-frontend-vue",
-        "ageHours": 303,
+        "ageHours": 320.2,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -827,7 +841,7 @@
         "createdAt": "2026-11-21T19:58:57Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1569",
         "repository": "cv-frontend-vue",
-        "ageHours": 304.2,
+        "ageHours": 321.4,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -841,7 +855,7 @@
         "createdAt": "2026-11-19T17:34:22Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8198",
         "repository": "CircuitVerse",
-        "ageHours": 354.7,
+        "ageHours": 371.8,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -855,7 +869,7 @@
         "createdAt": "2026-11-19T14:40:13Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1559",
         "repository": "cv-frontend-vue",
-        "ageHours": 357.6,
+        "ageHours": 374.7,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -869,7 +883,7 @@
         "createdAt": "2026-11-19T05:24:01Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1556",
         "repository": "cv-frontend-vue",
-        "ageHours": 366.8,
+        "ageHours": 384,
         "labels": []
       },
       {
@@ -880,7 +894,7 @@
         "createdAt": "2026-11-18T17:18:59Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8195",
         "repository": "CircuitVerse",
-        "ageHours": 378.9,
+        "ageHours": 396.1,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -894,7 +908,7 @@
         "createdAt": "2026-11-18T13:40:03Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1554",
         "repository": "cv-frontend-vue",
-        "ageHours": 382.6,
+        "ageHours": 399.7,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -908,7 +922,7 @@
         "createdAt": "2026-11-18T12:23:29Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1553",
         "repository": "cv-frontend-vue",
-        "ageHours": 383.8,
+        "ageHours": 401,
         "labels": [
           "🐞 bug"
         ]
@@ -921,7 +935,7 @@
         "createdAt": "2026-11-18T11:05:34Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1552",
         "repository": "cv-frontend-vue",
-        "ageHours": 385.1,
+        "ageHours": 402.3,
         "labels": [
           "🐞 bug"
         ]
@@ -934,7 +948,7 @@
         "createdAt": "2026-11-18T09:50:46Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1550",
         "repository": "cv-frontend-vue",
-        "ageHours": 386.4,
+        "ageHours": 403.6,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -948,7 +962,7 @@
         "createdAt": "2026-11-18T04:14:11Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8192",
         "repository": "CircuitVerse",
-        "ageHours": 392,
+        "ageHours": 409.2,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -962,7 +976,7 @@
         "createdAt": "2026-11-17T10:25:16Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
         "repository": "cv-frontend-vue",
-        "ageHours": 409.8,
+        "ageHours": 427,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -976,7 +990,7 @@
         "createdAt": "2026-11-17T07:42:15Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1544",
         "repository": "cv-frontend-vue",
-        "ageHours": 412.5,
+        "ageHours": 429.7,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -990,7 +1004,7 @@
         "createdAt": "2026-11-15T10:15:32Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8181",
         "repository": "CircuitVerse",
-        "ageHours": 458,
+        "ageHours": 475.2,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -1004,7 +1018,7 @@
         "createdAt": "2026-11-15T09:09:03Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8180",
         "repository": "CircuitVerse",
-        "ageHours": 459.1,
+        "ageHours": 476.3,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -1018,7 +1032,7 @@
         "createdAt": "2026-11-13T20:57:43Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8175",
         "repository": "CircuitVerse",
-        "ageHours": 495.3,
+        "ageHours": 512.4,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -1032,7 +1046,7 @@
         "createdAt": "2026-11-13T17:14:28Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1537",
         "repository": "cv-frontend-vue",
-        "ageHours": 499,
+        "ageHours": 516.2,
         "labels": [
           "🌟 feature",
           "pending triage"
@@ -1046,7 +1060,7 @@
         "createdAt": "2026-11-12T15:57:54Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1533",
         "repository": "cv-frontend-vue",
-        "ageHours": 524.3,
+        "ageHours": 541.4,
         "labels": []
       },
       {
@@ -1057,7 +1071,7 @@
         "createdAt": "2026-11-11T14:25:10Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8167",
         "repository": "CircuitVerse",
-        "ageHours": 549.8,
+        "ageHours": 567,
         "labels": [
           "🌟 feature",
           "pending triage"
@@ -1071,7 +1085,7 @@
         "createdAt": "2026-11-11T09:22:55Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8164",
         "repository": "CircuitVerse",
-        "ageHours": 554.8,
+        "ageHours": 572,
         "labels": [
           "🐞 bug"
         ]
@@ -1084,7 +1098,7 @@
         "createdAt": "2026-11-10T12:37:49Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8148",
         "repository": "CircuitVerse",
-        "ageHours": 575.6,
+        "ageHours": 592.8,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -1098,7 +1112,7 @@
         "createdAt": "2026-11-08T06:44:45Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1526",
         "repository": "cv-frontend-vue",
-        "ageHours": 629.5,
+        "ageHours": 646.7,
         "labels": [
           "🌟 feature",
           "pending triage"
@@ -1112,7 +1126,7 @@
         "createdAt": "2026-11-07T11:59:00Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8139",
         "repository": "CircuitVerse",
-        "ageHours": 648.2,
+        "ageHours": 665.4,
         "labels": [
           "🐞 bug"
         ]
@@ -1125,7 +1139,7 @@
         "createdAt": "2026-11-07T07:46:04Z",
         "url": "https://github.com/CircuitVerse/CircuitVerse/issues/8135",
         "repository": "CircuitVerse",
-        "ageHours": 652.5,
+        "ageHours": 669.6,
         "labels": [
           "🐞 bug",
           "pending triage"
@@ -1139,21 +1153,7 @@
         "createdAt": "2026-11-07T07:05:07Z",
         "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1518",
         "repository": "cv-frontend-vue",
-        "ageHours": 653.1,
-        "labels": [
-          "🐞 bug",
-          "pending triage"
-        ]
-      },
-      {
-        "number": 1517,
-        "title": "🐞 Bug: Adder Verilog export produces syntax errors when only one output is connected & drops Cout in v1",
-        "author": "Psykii22",
-        "authorAvatar": "https://avatars.githubusercontent.com/u/189542486?v=4",
-        "createdAt": "2026-11-07T06:54:32Z",
-        "url": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1517",
-        "repository": "cv-frontend-vue",
-        "ageHours": 653.3,
+        "ageHours": 670.3,
         "labels": [
           "🐞 bug",
           "pending triage"
